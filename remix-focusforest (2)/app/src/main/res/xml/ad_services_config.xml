@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ad-services-config xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Explicitly disable AdServices measurement, attribution, topics, and protected audience -->
+    <!-- to prevent attempting to bind to unavailable measurement services in emulator and production environments -->
+    <attribution allowAdAttribution="false" />
+    <topics allowTopicsRetrieval="false" />
+    <protected-audience allowProtectedAudience="false" />
+</ad-services-config>
